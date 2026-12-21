@@ -1,0 +1,12 @@
+# owenmcdonald-hq94 local ignores (93ceb4)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+coverage.xml
+.coverage
